@@ -1,0 +1,9 @@
+CREATE TABLE Wallets (
+Wallet_id INT PRIMARY KEY AUTO_INCREMENT,
+User_id INT NOT NULL,
+Balance DECIMAL(10,2) NOT NULL CHECK(Balance>=0),
+Wallet_type VARCHAR(20) CHECK (Wallet_type IN ('SAVINGS','CASH')),
+Created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+FOREIGN KEY(User_id) REFERENCES Users(User_id));
+
+

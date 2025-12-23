@@ -1,0 +1,8 @@
+
+CREATE TABLE Users (User_id INT PRIMARY KEY AUTO_INCREMENT,
+      Full_name VARCHAR(100) NOT NULL,
+      Email VARCHAR(100) NOT NULL UNIQUE,
+      Phone VARCHAR(50) UNIQUE,
+      Created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+      desc users;
+      
